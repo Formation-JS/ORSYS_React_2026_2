@@ -2,14 +2,15 @@ import type { Product } from '../../@types/product';
 
 type ProductTableProps = {
   products: Product[];
+  onProductDelete?: (id: string) => void;
 };
-export default function ProductTable({ products }: ProductTableProps) {
+export default function ProductTable({ products, onProductDelete }: ProductTableProps) {
 
   return (
     <table>
       <ProductTableHeader />
       <tbody>
-        {products.map(product => <ProductTableRow key={product.id} {...product} />)}
+        {products.map(product => <ProductTableRow key={product.id} {...product} onDelete={onProductDelete} />)}
       </tbody>
     </table>
   );
@@ -23,12 +24,15 @@ const ProductTableHeader = () => (
       <th>Prix</th>
       <th>Promo</th>
       <th>Categorie</th>
+      <th></th>
     </tr>
   </thead>
 );
 
-type ProductTableRowProps = Product & {};
-function ProductTableRow({ id, name, desc, price, onSale, categorie }: ProductTableRowProps) {
+type ProductTableRowProps = Product & {
+  onDelete?: (id: string) => void;
+};
+function ProductTableRow({ id, name, desc, price, onSale, categorie, onDelete }: ProductTableRowProps) {
 
   return (
     <tr>
@@ -37,6 +41,11 @@ function ProductTableRow({ id, name, desc, price, onSale, categorie }: ProductTa
       <td>{price.toLocaleString('fr-fr', { style: 'currency', currency: 'EUR' })}</td>
       <td>{onSale ? 'Oui' : 'Non'}</td>
       <td>{categorie}</td>
+      <td>
+        {onDelete && (
+          <button onClick={() => onDelete(id)}>Supprimer</button>
+        )}
+      </td>
     </tr>
   );
 }

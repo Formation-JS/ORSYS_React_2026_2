@@ -1,7 +1,7 @@
 import './App.css'
 import Header from './ui/Header/Header';
 import Counter from './components/Counter/Counter';
-import ProductForm from './components/Product/ProductForm';
+import ProductDemo from './features/Product/ProductDemo';
 
 
 function App() {
@@ -10,11 +10,10 @@ function App() {
     <>
       <Header />
       <h1>Demo</h1>
-      <h2>State</h2>
       <Counter />
+      <hr/>
 
-      <h2>Formulaire</h2>
-      <ProductForm />
+      <ProductDemo />
     </>
   )
 }
