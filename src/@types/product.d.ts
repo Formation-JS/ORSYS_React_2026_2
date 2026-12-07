@@ -11,3 +11,5 @@ export type Product = {
   onSale: boolean;
   categorie: 'FOOD' | 'NO-FOOD'
 };
+
+export type ProductData = Omit<Product, 'id'>;

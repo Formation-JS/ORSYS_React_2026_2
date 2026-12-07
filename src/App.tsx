@@ -1,9 +1,7 @@
 import './App.css'
 import Header from './ui/Header/Header';
-import products from './components/Product/mock-data.json';
-import ProductTable from './components/Product/ProductTable';
-import type { Product } from './@types/product';
 import Counter from './components/Counter/Counter';
+import ProductForm from './components/Product/ProductForm';
 
 
 function App() {
@@ -11,9 +9,12 @@ function App() {
   return (
     <>
       <Header />
-      <ProductTable products={products as Product[]} />
-      <hr/>
+      <h1>Demo</h1>
+      <h2>State</h2>
       <Counter />
+
+      <h2>Formulaire</h2>
+      <ProductForm />
     </>
   )
 }
