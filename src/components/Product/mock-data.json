@@ -1,0 +1,82 @@
+[
+  {
+    "id": "art-fr-001",
+    "name": "Calendrier de l’Avent des Terroirs",
+    "desc": "24 mignardises artisanales : calissons d’Aix, nougats de Montélimar et pâtes de fruits d’Auvergne.",
+    "price": 49.9,
+    "onSale": false,
+    "categorie": "FOOD"
+  },
+  {
+    "id": "art-fr-002",
+    "name": "Bougie Parfumée \"Sous le Sapin\"",
+    "desc": "Cire végétale de soja coulée à la main à Grasse, senteur aiguilles de pin et feu de bois.",
+    "price": 24.5,
+    "onSale": true,
+    "categorie": "NO-FOOD"
+  },
+  {
+    "id": "art-fr-003",
+    "name": "Terrine de Foie Gras de Canard au Loupiac",
+    "desc": "Préparation traditionnelle du Sud-Ouest, assaisonnée au sel de Guérande et poivre de Sichuan.",
+    "price": 38,
+    "onSale": false,
+    "categorie": "FOOD"
+  },
+  {
+    "id": "art-fr-004",
+    "name": "Écharpe en Laine Mérinos d’Arles",
+    "desc": "Tissée dans le Tarn, douce et chaude avec motif chevrons gris perle.",
+    "price": 65,
+    "onSale": false,
+    "categorie": "NO-FOOD"
+  },
+  {
+    "id": "art-fr-005",
+    "name": "Coffret Dégustation de Miels de Montagne",
+    "desc": "Trio de pots récoltés dans les Vosges : sapin, châtaignier et fleurs sauvages.",
+    "price": 22.9,
+    "onSale": true,
+    "categorie": "FOOD"
+  },
+  {
+    "id": "art-fr-006",
+    "name": "Santon de Provence \"Le Boulanger\"",
+    "desc": "Figurine en argile façonnée et peinte à la main dans un atelier d’Aubagne (7 cm).",
+    "price": 18,
+    "onSale": false,
+    "categorie": "NO-FOOD"
+  },
+  {
+    "id": "art-fr-007",
+    "name": "Pain d’Épices Artisanal à l’Orange Confite",
+    "desc": "Recette ancestrale de Dijon au miel de printemps et écorces d’agrumes bio.",
+    "price": 14.5,
+    "onSale": false,
+    "categorie": "FOOD"
+  },
+  {
+    "id": "art-fr-008",
+    "name": "Boule de Noël en Verre Soufflé de Meisenthal",
+    "desc": null,
+    "price": 32,
+    "onSale": false,
+    "categorie": "NO-FOOD"
+  },
+  {
+    "id": "art-fr-009",
+    "name": "Chocolats Fins \"Étoiles de Minuit\"",
+    "desc": "Assortiment de 16 ganaches et pralinés noisette du Piémont par un maître chocolatier lyonnais.",
+    "price": 29,
+    "onSale": true,
+    "categorie": "FOOD"
+  },
+  {
+    "id": "art-fr-010",
+    "name": "Planche à Découper en Bois d’Olivier",
+    "desc": "Pièce unique sculptée à la main en Provence, idéale pour présenter les fromages de fête.",
+    "price": 42,
+    "onSale": false,
+    "categorie": "NO-FOOD"
+  }
+]

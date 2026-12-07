@@ -1,0 +1,11 @@
+.example-header {
+  background-color: aqua;
+  color: navy;
+  padding: 0.5em 1em;
+  border-bottom: solid 0.3ch navy;
+}
+
+.example-header > p {
+  font-size: 2em;
+  font-family: 'Comic sans MS';
+}
