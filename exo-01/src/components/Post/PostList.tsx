@@ -7,7 +7,6 @@ type PostListProps = {
 export default function PostList({ posts = [], onPostDelete = () => {} }: PostListProps) {
   return (
     <>
-      <h2>Liste des postes</h2>
       {posts.map(post => (
         <PostListItem key={post.id} {...post} onDelete={onPostDelete} />
       ))}
