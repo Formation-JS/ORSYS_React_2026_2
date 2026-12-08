@@ -18,7 +18,7 @@ type PostListItemProps = Post & { onDelete: (id: string) => void };
 function PostListItem({ id, title, author, createdAt, updatedAt, tags, onDelete }: PostListItemProps) {
   
   const displayDate = new Date(updatedAt ?? createdAt).toLocaleString('fr-fr');
-  const handleDelt = () => {
+  const handleDelete = () => {
     onDelete(id);
   };
 
@@ -27,7 +27,7 @@ function PostListItem({ id, title, author, createdAt, updatedAt, tags, onDelete 
       <p>{title}</p>
       <p>Par {author} le {displayDate}.</p>
       <p>Tags : {tags.join(', ') || 'N/A'}</p>
-      <button onClick={handleDelt}>Supprimer</button>
+      <button onClick={handleDelete}>Supprimer</button>
     </article>
   )
 }

@@ -30,7 +30,7 @@ export function getOrCreateCache<T>(key : string, request: () => Promise<T> ) : 
   return promise;
 }
 
-export function invalideCache(key: string) {
+export function invalidateCache(key: string) {
     // Cleanup de la clef
   const cacheKey = getCacheKey(key);
 

@@ -1,30 +1,33 @@
-import type { PostData } from '../@types/post';
-import type { StatsPosts } from '../@types/stats';
+import type { Post, PostData } from '../@types/post';
 
 
-export async function addPost(data : PostData) {
+export async function addPost(data: PostData): Promise<Post> {
 
   const response = await fetch('http://localhost:3000/api/posts', {
     method: 'POST',
     headers: {
-      'content-type' : 'application/json'
+      'content-type': 'application/json'
     },
     body: JSON.stringify(data)
   });
 
-  const result = await response.json();
-
-  return result;
+  return await response.json();
 }
 
-export async function getStatsPosts() : Promise<StatsPosts> {
+export async function getAllPosts(): Promise<Post[]> {
 
-  return fetch('http://localhost:3000/api/stats/posts').then(response => {
+  // ↓ Latence pour la démo
+  await (new Promise(resolve => setTimeout(resolve, 1000)));
 
-    if(!response.ok) {
-      throw new Error(`Request Error ${response.status}`)
-    }
+  const response = await fetch('http://localhost:3000/api/posts?limit=5', {
+    method: 'GET'
+  });
+  return await response.json();
+}
 
-    return response.json();
-  })
+export async function removePost(id: string): Promise<void> {
+
+  await fetch(`http://localhost:3000/api/posts/${id}`, {
+    method: 'DELETE'
+  });
 }

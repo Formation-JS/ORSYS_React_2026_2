@@ -1,19 +1,25 @@
 import './App.css'
-import PostFrom from './components/Post/PostForm';
-import PostStatsRequester from './components/Stats/PostStats';
+import PostForm from './components/Post/PostForm';
+import PostPanel from './features/Post/PostPanel';
+import StatsPanel from './features/Stats/StatsPanel';
 
 function App() {
 
   return (
     <>
       <h1>Correction de l'exercice</h1>
+      <br/>
+
       <h2>Statistique</h2>
-      <PostStatsRequester />
+      <StatsPanel />
+      <br/>
 
       <h2>Formulaire</h2>
-      <PostFrom />
+      <PostForm />
+      <br/>
 
-
+      <h2>Liste des articles</h2>
+      <PostPanel />
     </>
   )
 }

@@ -14,18 +14,16 @@ type PostFormState = {
   message: string | null;
 }
 
-export default function PostFrom() {
+export default function PostForm() {
   const inputId = useId();
   const [nbTag, setNbTag] = useState(1);
 
-  const handlePostSubmit =  async (state : PostFormState, formData : FormData) : Promise<PostFormState> => {
+  const handlePostSubmit =  async (_state : PostFormState, formData : FormData) : Promise<PostFormState> => {
     const rawData = {
       ...Object.fromEntries(formData.entries()),
       tags: formData.getAll('tags').filter(tag => tag.toString().trim() !== '')
     }
     const { success, data, error } = await postSchema.safeParseAsync(rawData);
-
-    await (new Promise((resolve) => setTimeout(resolve, 1_000)))
 
     if(!success) {
       console.log(z.prettifyError(error));
@@ -35,6 +33,7 @@ export default function PostFrom() {
     }
 
     const result = await addPost(data);
+
     return {
       message: `Poste ajouté avec l'id ${result.id}`
     };
@@ -43,7 +42,7 @@ export default function PostFrom() {
   const [state, handleAction, isPending] = useActionState(handlePostSubmit, { message: null});
 
   return (
-    <form className={style['post-from']} action={handleAction}>
+    <form className={style['post-form']} action={handleAction}>
       <div>
         <label htmlFor={inputId + '-title'}>Titre</label>
         <input id={inputId + '-title'} type='text' name='title' />
