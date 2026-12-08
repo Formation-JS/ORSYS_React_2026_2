@@ -1,0 +1,20 @@
+.post-item {
+  padding: 1em;
+  background-color: linen;
+  border-radius: 0.5em;
+  display: flex;
+  gap: 0.5ch;
+}
+
+.post-from {
+  > div {
+    display: flex;
+    gap: 0.5ch;
+  }
+
+  > div:global(.tag) > div {
+    display: flex;
+    flex-direction: column;
+    width: 100px;
+  }
+}
