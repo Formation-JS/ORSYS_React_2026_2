@@ -29,14 +29,18 @@ export default function PostPanel() {
 
   const handlePostDelete = async (id: string) => {
     await removePost(id);
-
-    invalidateCache('post/all');
-    setLoading(true);
-    setNow(Date.now());
+    handleRefresh();
   };
+
+  const handleRefresh = () => {
+    invalidateCache('post/all');
+    setNow(Date.now());
+    setLoading(true);
+  }
 
   return (
     <>
+      <button onClick={handleRefresh}>Refresh</button>
       {isLoading ? (
         <p>Chargement de la liste...</p>
       ) : (
