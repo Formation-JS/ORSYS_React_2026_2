@@ -10,6 +10,7 @@ export default function AuthorStatsRequester() {
   let promise = cache.get('stats/authors');
   if (promise === undefined) {
     promise = getStatsAuthor();
+    cache.set('stats/authors', promise);
   }
 
   return (
