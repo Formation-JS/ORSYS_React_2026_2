@@ -1,0 +1,11 @@
+.header {
+  color: aquamarine;
+  border-bottom: aquamarine solid 0.5ch;
+  background-color: darkred;
+  padding: 0.5em;
+  margin-bottom: 1em;
+
+  > h1 {
+    font-size: 2em;
+  }
+}
